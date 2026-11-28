@@ -1,0 +1,295 @@
+================================================================================
+QUY TRÌNH (SOP) NGHIÊN CỨU SẢN PHẨM & NGÀNH HÀNG MỚI
+(100% CÔNG CỤ MIỄN PHÍ CỦA GOOGLE - KHÔNG DÙNG TÌM KIẾM HÌNH ẢNH)
+================================================================================
+Mục tiêu: Hướng dẫn nhân sự mới tự nghiên cứu, thẩm định nhu cầu, phân tích đối
+thủ và đề xuất sản phẩm/ngành hàng mới bằng dữ liệu thực tế từ hệ sinh thái Google.
+
+
+--------------------------------------------------------------------------------
+PHẦN 0: CHUẨN BỊ TRƯỚC KHI BẮT ĐẦU (BẮT BUỘC)
+--------------------------------------------------------------------------------
+1. Bộ 7 công cụ miễn phí sử dụng xuyên suốt quy trình:
+   - Google Search (mở bằng Trình duyệt ẩn danh - Incognito)
+   - Tab Google Shopping
+   - Google Trends (trends.google.com)
+   - Google Keyword Planner (bản miễn phí trong Google Ads: khi tạo tài khoản,
+     chọn "Chuyển sang chế độ chuyên gia" -> "Tạo tài khoản không cần chiến dịch"
+     để không cần nhập thẻ thanh toán)
+   - Google Ads Transparency Center (adstransparency.google.com)
+   - YouTube
+   - Google Sheets (để đóng gói báo cáo nộp duyệt)
+
+2. Quy tắc cài đặt môi trường chuẩn:
+   - Luôn thao tác trên trình duyệt ẩn danh để tránh lịch sử tìm kiếm cá nhân làm
+     sai lệch kết quả.
+   - Khi nghiên cứu thị trường nước ngoài, thêm trực tiếp đuôi &gl=[mã quốc gia]
+     và &hl=[mã ngôn ngữ] vào cuối đường dẫn Google Search, hoặc chỉnh trong mục
+     Cài đặt tìm kiếm -> Khu vực & Ngôn ngữ.
+     Ví dụ:
+       + Mỹ: &gl=us&hl=en
+       + Tây Ban Nha: &gl=es&hl=es
+       + Việt Nam: &gl=vn&hl=vi
+
+
+--------------------------------------------------------------------------------
+BƯỚC 1: MỞ RỘNG Ý TƯỞNG & GOM TỪ KHÓA HẠT GIỐNG (SEED KEYWORDS)
+Thời gian thực hiện: 15 - 20 phút
+--------------------------------------------------------------------------------
+Mục tiêu: Tìm ra đúng tên gọi mà khách hàng bản địa đang dùng để tìm sản phẩm,
+tránh dùng tên tự nghĩ hoặc dịch sát nghĩa từ nhà cung cấp.
+
+1. Liệt kê 5 - 10 từ khóa ban đầu theo 3 góc nhìn:
+   - Tên sản phẩm trực tiếp (VD: máy massage cổ, đèn ngủ cảm biến)
+   - Vấn đề / Nỗi đau khách hàng (VD: đau mỏi vai gáy dân văn phòng, mất ngủ)
+   - Công dụng / Đặc tính (VD: chườm nóng cổ, sạc không dây)
+
+2. Quét gợi ý tự động (Google Autocomplete):
+   - Gõ "[từ khóa gốc] + khoảng trắng" rồi lần lượt gõ thêm các chữ cái a, b, c...
+     để ghi lại toàn bộ cụm từ Google tự động gợi ý.
+   - Gõ dấu gạch dưới "_ [từ khóa gốc]" để xem khách thường thêm tiền tố gì phía
+     trước sản phẩm (VD: best, portable, mini, wireless).
+   - Kéo xuống cuối trang 1 Google, chép lại toàn bộ mục "Tìm kiếm có liên quan"
+     (Related Searches).
+
+3. Đọc bộ lọc trên Tab Google Shopping:
+   - Chuyển sang tab Shopping với từ khóa ngành hàng.
+   - Quan sát cột bộ lọc bên trái: ghi lại các phân khúc giá, tính năng nổi bật,
+     chất liệu và tên thương hiệu Google tự động phân loại. Đây là những tiêu chí
+     ra quyết định quan trọng nhất của người mua.
+
+=> ĐẦU RA BƯỚC 1: Danh sách 15 - 25 từ khóa hạt giống chuẩn ngôn ngữ người dùng.
+
+
+--------------------------------------------------------------------------------
+BƯỚC 2: KIỂM CHỨNG XU HƯỚNG & MÙA VỤ TRÊN GOOGLE TRENDS
+Thời gian thực hiện: 15 phút
+--------------------------------------------------------------------------------
+Mục tiêu: Kiểm tra xem nhu cầu thị trường đang tăng trưởng, ổn định hay đã chết.
+
+1. Truy cập Google Trends, nhập từ khóa chính, chọn đúng Quốc gia mục tiêu.
+
+2. Soi 2 khung thời gian bắt buộc:
+   - Khung 5 năm (Past 5 years) để phân loại dạng nhu cầu:
+     + Quanh năm ổn định / Tăng trưởng đều: Đường biểu đồ đi ngang cao hoặc dốc
+       lên qua từng năm -> TỐT.
+     + Theo mùa vụ (Seasonal): Lặp lại đỉnh đều đặn vào cùng một số tháng mỗi năm
+       -> ĐẠT (ghi chú rõ tháng bắt đầu tăng để lên lịch bán trước 4 - 6 tuần).
+     + Trend ảo / Đã thoái trào (Fad): Dựng đứng một cột duy nhất trong quá khứ
+       rồi rơi tự do sát đáy -> LOẠI NGAY.
+   - Khung 12 tháng gần nhất (Past 12 months): Kiểm tra xem 3 tháng gần đây nhu
+     cầu đang chững lại hay tăng tốc.
+
+3. Kiểm tra chéo 3 kênh tìm kiếm:
+   - Chuyển bộ lọc từ "Tìm kiếm trên web" (Web Search) sang "Google Shopping" và
+     "Tìm kiếm trên YouTube" (YouTube Search). Nếu cả 3 kênh cùng đi lên, tín hiệu
+     mua hàng rất chắc chắn.
+
+4. Chọn tên gọi phổ biến nhất:
+   - Dùng tính năng "So sánh" (Compare) đặt tối đa 5 cách gọi khác nhau của cùng
+     1 sản phẩm lên cùng biểu đồ. Giữ tên gọi có đường biểu đồ cao nhất làm từ
+     khóa chính.
+
+5. Săn biến thể sản phẩm mới nổi:
+   - Kéo xuống bảng "Cụm từ tìm kiếm có liên quan" (Related queries), đổi bộ lọc
+     từ "Hàng đầu" (Top) sang "Gia tăng" (Rising).
+   - Ghi lại các cụm có nhãn "Đột phá" (Breakout - tăng trên 5.000%) vì đây là
+     tính năng mới hoặc phiên bản cải tiến khách đang đổ xô tìm kiếm.
+
+
+--------------------------------------------------------------------------------
+BƯỚC 3: ĐO LƯỢNG TÌM KIẾM & GIÁ THẦU TRÊN GOOGLE KEYWORD PLANNER
+Thời gian thực hiện: 20 - 30 phút
+--------------------------------------------------------------------------------
+Mục tiêu: Lấy dữ liệu định lượng để đánh giá quy mô thị trường và mức độ sẵn sàng
+chi tiền của khách hàng.
+
+1. Mở Google Keyword Planner -> chọn "Khám phá các từ khóa mới" (Discover new keywords).
+2. Cài đặt đúng Vị trí (Quốc gia) và Ngôn ngữ ở thanh phía trên.
+3. Chạy song song 2 chế độ:
+   - Chế độ 1 (Bắt đầu bằng từ khóa): Nhập tối đa 10 từ khóa hạt giống tốt nhất
+     từ Bước 1 -> Nhấn "Nhận kết quả" -> Xuất file Google Sheets/CSV.
+   - Chế độ 2 (Bắt đầu bằng trang web): Lấy URL trang sản phẩm của 3 đối thủ bán
+     đúng mẫu đó (lấy từ Bước 4), dán vào ô URL và chọn "Chỉ sử dụng trang này"
+     (Use only this page) để Google trích xuất đúng từ khóa thương mại của sản phẩm.
+
+4. Cách đọc dữ liệu trên bản miễn phí:
+   - Bản miễn phí hiển thị khoảng tìm kiếm (VD: 100 - 1K, 1K - 10K, 10K - 100K),
+     đủ để ước lượng quy mô thị trường.
+   - Chỉ số ưu tiên kiểm tra:
+     + Thay đổi 3 tháng & So với cùng kỳ năm ngoái (YoY change): Ưu tiên từ khóa
+       tăng dương (+100%, +900%).
+     + Giá thầu đầu trang (Top of page bid - Thấp & Cao): Có mức giá rõ ràng chứng
+       tỏ đối thủ đang chi tiền thật mua từ khóa (có chuyển đổi). Nếu bỏ trống (--),
+       thường là chưa có người chạy ads hoặc không có ý định mua.
+
+5. Phân loại từ khóa theo 4 nhóm Ý định tìm kiếm (Search Intent):
+   - Mua hàng trực tiếp (Transactional): Chứa từ mua, giá, giảm giá, chính hãng,
+     tốt nhất hoặc thông số/tính năng cụ thể -> ƯU TIÊN SỐ 1.
+   - So sánh & Đánh giá (Commercial): Chứa review, đánh giá, so sánh, vs, có tốt
+     không, loại nào tốt -> ƯU TIÊN SỐ 2.
+   - Tìm giải pháp cho nỗi đau (Problem-aware): Mô tả triệu chứng/vấn đề cần xử lý
+     nhưng chưa nhắc tên sản phẩm -> Dùng làm góc viết nội dung & quảng cáo.
+   - Thông tin chung (Informational) & Phủ định (Negative): Cách tự làm (DIY), miễn
+     phí (free), đồ cũ (used), sửa chữa (repair), hướng dẫn sử dụng (manual)
+     -> Tách riêng sang cột loại trừ.
+
+
+--------------------------------------------------------------------------------
+BƯỚC 4: SOI MẶT BẰNG ĐỐI THỦ, GIÁ BÁN & QUẢNG CÁO ĐANG CHẠY
+Thời gian thực hiện: 25 - 30 phút
+--------------------------------------------------------------------------------
+Mục tiêu: Kiểm tra trực tiếp ai đang bán, bán giá nào và có đang chi tiền chạy
+quảng cáo đều đặn hay không.
+
+4.1. Đánh giá Trang 1 Google & Độ cạnh tranh
+Gõ 3 - 5 từ khóa mua hàng chính lên Google Search (ẩn danh) và kiểm tra:
+- Tín hiệu thương mại: Trang 1 có dải thẻ Google Shopping và nhiều kết quả
+  "Được tài trợ" (Sponsored) không? Có nhiều chứng tỏ thị trường đang có dòng tiền.
+- Cấu trúc đối thủ Top 10:
+  + Nếu 10/10 là sàn lớn (Amazon, Shopee, Walmart...) hoặc tập đoàn lớn: rất khó
+    cạnh tranh nếu không có điểm khác biệt rõ rệt.
+  + Nếu có ít nhất 3 - 4 website bán hàng độc lập (cửa hàng riêng): thị trường có
+    cửa cho thương hiệu mới tham gia.
+- Bộ câu lệnh lọc nhanh đối thủ bán lẻ độc lập (gõ trực tiếp vào ô Google Search):
+  + inurl:/products/ "từ khóa sản phẩm"
+    (Lọc ra các trang chi tiết sản phẩm của các cửa hàng thương mại điện tử)
+  + "powered by shopify" "từ khóa sản phẩm"
+    (Lọc ra các cửa hàng DTC để học cách làm landing page, combo, chính sách)
+- Đo độ khó SEO nhanh bằng câu lệnh:
+  + allintitle:"từ khóa chính xác"
+    (Đếm số trang web đặt đúng cụm từ đó trên tiêu đề. Dưới 50 - 100 kết quả là
+    ngách còn thoáng, dễ cạnh tranh).
+
+4.2. Khảo sát mặt bằng giá bán
+Vào tab Google Shopping và 5 website đối thủ tìm được ở trên, ghi lại 3 mốc:
+- Giá thấp nhất (phân khúc hàng giá rẻ / phổ thông)
+- Giá phổ biến nhất (vùng giá nhiều cửa hàng bán nhất, khách dễ chấp nhận)
+- Giá cao nhất (phân khúc làm thương hiệu tốt, có kèm combo/phụ kiện)
+
+4.3. Soi quảng cáo đối thủ bằng Google Ads Transparency Center
+1. Truy cập: adstransparency.google.com
+2. Chọn đúng Quốc gia mục tiêu và khung thời gian "30 ngày qua".
+3. Nhập tên miền (domain) của 3 - 5 đối thủ mạnh nhất.
+4. Ghi chép 4 thông tin cốt lõi:
+   - Số lượng mẫu quảng cáo đang chạy (chạy đều nhiều mẫu = sản phẩm ra đơn tốt).
+   - Định dạng chủ lực (Search, Shopping hay Video YouTube).
+   - Thông điệp bán hàng (Angles): Công dụng nào được nhấn mạnh ở tiêu đề đầu tiên?
+   - Ưu đãi (Offer): Freeship, mua 1 tặng 1, giảm theo combo, hay dùng thử hoàn tiền?
+
+
+--------------------------------------------------------------------------------
+BƯỚC 5: ĐÀO SÂU NỖI ĐAU KHÁCH HÀNG & ĐIỂM YẾU SẢN PHẨM ĐỐI THỦ
+Thời gian thực hiện: 20 - 30 phút
+--------------------------------------------------------------------------------
+Mục tiêu: Tìm ra điểm khách đang chê ở sản phẩm hiện có và câu hỏi khiến họ còn
+do dự trước khi mua.
+
+1. Hộp "Mọi người cũng hỏi" (People Also Ask):
+   - Tìm từ khóa chính trên Google Search, tìm hộp câu hỏi mở rộng.
+   - Bấm mở liên tục 8 - 10 câu hỏi để Google tự động bung thêm các câu hỏi sâu hơn.
+   - Chép lại toàn bộ thắc mắc phổ biến (độ bền, cách vệ sinh, đối tượng phù hợp...)
+     để làm mô tả sản phẩm và mục FAQ.
+
+2. Tab "Diễn đàn" (Forums) & Reddit:
+   - Chuyển sang tab Forums ngay trên thanh công cụ của Google Search.
+   - Hoặc dùng câu lệnh:
+     site:reddit.com "tên sản phẩm hoặc vấn đề" ("worth it" OR "problem" OR "hate" OR "alternative" OR "recommend")
+   - Đọc 5 - 10 chủ đề nhiều bình luận nhất và ghi lại 3 nhóm:
+     (1) Lý do họ quyết định mua
+     (2) Điểm họ phàn nàn / thất vọng nhất
+     (3) Đúng cụm từ họ tự dùng để mô tả vấn đề
+
+3. Đánh giá thực tế trên YouTube:
+   - Tìm: "[tên sản phẩm] review", "[tên sản phẩm] honest review", hoặc "[tên sản phẩm] vs".
+   - Mở Bộ lọc (Filters) -> chọn "Tháng này" (This month) hoặc sắp xếp theo
+     "Lượt xem" (View count).
+   - Đọc 30 - 50 bình luận hàng đầu bên dưới video để gom nhanh các băn khoăn thực
+     tế của người đang định mua.
+
+
+--------------------------------------------------------------------------------
+BƯỚC 6: CHẤM ĐIỂM GO / NO-GO TRƯỚC KHI BÁO CÁO
+--------------------------------------------------------------------------------
+Chấm điểm từng tiêu chí trên thang 1 - 5 (Tổng tối đa: 25 điểm):
+
+1. Xu hướng (Google Trends):
+   - 1-2 điểm: Đang giảm mạnh hoặc trend ảo 1 lần rồi tắt.
+   - 3 điểm: Đi ngang ổn định hoặc mùa vụ ngắn (dưới 2 tháng).
+   - 4-5 điểm: Tăng trưởng đều qua nhiều năm hoặc có cụm từ Breakout.
+
+2. Nhu cầu & Ý định mua (Keyword Planner):
+   - 1-2 điểm: Lượng tìm kiếm quá nhỏ (dưới 100/tháng), không có giá thầu Bid.
+   - 3 điểm: Lượng tìm kiếm vừa phải (100 - 1K/tháng), có giá thầu nhưng thấp.
+   - 4-5 điểm: Tìm kiếm tốt (trên 1K/tháng), YoY tăng dương, có giá thầu Bid rõ ràng.
+
+3. Mức độ cạnh tranh (SERP & Ads Transparency):
+   - 1-2 điểm: 100% sàn lớn chiếm Top 10, hoặc đối thủ phá giá sát sàn.
+   - 3 điểm: Có đối thủ độc lập nhưng thị trường đã khá đông.
+   - 4-5 điểm: Có 3 - 5 cửa hàng độc lập chạy Ads đều (chứng minh có tiền) nhưng
+     trang bán hàng hoặc thông điệp của họ còn sơ sài, dễ làm tốt hơn.
+
+4. Không gian giá bán (Google Shopping):
+   - 1-2 điểm: Giá bán quá thấp, khó gánh chi phí quảng cáo và vận chuyển.
+   - 3 điểm: Giá tầm trung, cần bán theo combo/bundle để tăng giá trị đơn.
+   - 4-5 điểm: Mặt bằng giá dày, có khoảng chênh rõ giữa hàng giá rẻ và hàng thương hiệu.
+
+5. Nỗi đau & Góc bán hàng (Forums / YouTube / PAA):
+   - 1-2 điểm: Giải quyết vấn đề mờ nhạt, khách không thực sự cấp thiết.
+   - 3 điểm: Nhu cầu thật nhưng sản phẩm hiện tại đã làm quá tốt, khó cải tiến.
+   - 4-5 điểm: Khách phàn nàn rõ về lỗi sản phẩm cũ hoặc có nỗi đau cấp bách sẵn
+     sàng chi tiền ngay.
+
+QUY TẮC RA QUYẾT ĐỊNH:
+- 20 - 25 điểm (GO)       : Đủ tiêu chuẩn đề xuất nhập mẫu / test thị trường.
+- 15 - 19 điểm (CÂN NHẮC) : Cần tìm thêm góc ngách (đối tượng nhỏ hơn, cải tiến
+                            tính năng hoặc đóng combo) trước khi duyệt.
+- Dưới 15 điểm (NO-GO)    : Lưu hồ sơ và loại bỏ.
+
+5 DẤU HIỆU LOẠI NHANH (RED FLAGS - GẶP 1 TRONG 5 THÌ DỪNG NGAY):
+[1] Biểu đồ Google Trends 5 năm chỉ có 1 đỉnh duy nhất trong quá khứ rồi giảm liên tục.
+[2] Không có thẻ Google Shopping và không có đối thủ nào chạy quảng cáo trên
+    Ads Transparency Center.
+[3] Sản phẩm dễ vi phạm chính sách quảng cáo hoặc đòi hỏi giấy phép y tế/pháp lý
+    quá phức tạp vượt khả năng xử lý hiện tại.
+[4] Người dùng trên Forums/YouTube đồng loạt đánh giá sản phẩm là "vô dụng / lừa đảo"
+    ở công năng cốt lõi (không phải lỗi riêng lẻ của 1 shop).
+[5] Giá bán phổ biến trên thị trường quá thấp so với chi phí vận hành bán online.
+
+
+--------------------------------------------------------------------------------
+BƯỚC 7: ĐÓNG GÓI KẾT QUẢ VÀO GOOGLE SHEETS ĐỂ NỘP DUYỆT
+--------------------------------------------------------------------------------
+Mỗi sản phẩm trình bày gọn trong 1 file Google Sheets gồm 3 tab cố định:
+
+* TAB 1: TỔNG QUAN & CHẤM ĐIỂM (Summary & Scorecard)
+  - Tên sản phẩm, thị trường mục tiêu, kết luận (GO / CÂN NHẮC / NO-GO), tổng điểm /25.
+  - Tóm tắt 3 dòng: Xu hướng Trends | Khoảng giá bán phổ biến | Lý do nên/không nên làm.
+  - Ảnh chụp biểu đồ Google Trends (khung 5 năm và 12 tháng).
+
+* TAB 2: DỮ LIỆU TỪ KHÓA (Keyword Pool)
+  - Các cột bắt buộc:
+    [Từ khóa] | [Nhóm Intent] | [Khoảng tìm kiếm/tháng] | [Tăng trưởng YoY] |
+    [Giá thầu Bid Thấp-Cao] | [Số kết quả allintitle] | [Mức ưu tiên: P1 / P2 / Loại trừ]
+  - Chốt tối thiểu 15 - 25 từ khóa P1 sắc nhất để dùng cho trang sản phẩm & quảng cáo.
+
+* TAB 3: ĐỐI THỦ & INSIGHT KHÁCH HÀNG (Competitors & Insights)
+  - Bảng đối thủ (3 - 5 đối thủ tiêu biểu):
+    [Tên thương hiệu] | [Link trang sản phẩm] | [Giá bán] |
+    [Link Ads Transparency Center] | [Thông điệp quảng cáo chính] | [Điểm mạnh / Điểm yếu]
+  - Bảng Insight (từ PAA, Forums, YouTube):
+    [Nỗi đau / Lý do mua] | [Điểm khách chê ở đối thủ] |
+    [Câu hỏi khách hỏi trước khi mua] | [Đề xuất góc bán hàng (Angle) của mình]
+
+
+--------------------------------------------------------------------------------
+LỘ TRÌNH THỰC HÀNH CHO NHÂN SỰ MỚI (TUẦN ĐẦU TIÊN)
+--------------------------------------------------------------------------------
+- Ngày 1 - 2: Thực hành trọn vẹn 7 bước với 1 sản phẩm đang bán chạy sẵn của công
+  ty (không xem báo cáo cũ) để đối chiếu độ chuẩn xác của cách đọc dữ liệu.
+  (Thời lượng mục tiêu lần đầu: 2,5 - 3 giờ / sản phẩm).
+
+- Ngày 3 - 5: Nghiên cứu độc lập 3 sản phẩm mới hoàn toàn và nộp file Google Sheets
+  để quản lý phản biện từng tab. Khi đã quen thao tác và bộ câu lệnh, rút chuẩn
+  thời gian xuống còn 45 - 60 phút / sản phẩm.
+================================================================================

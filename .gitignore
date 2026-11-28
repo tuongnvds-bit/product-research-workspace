@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / local config
+.env
+*.credentials.json
+token.json
+
+# Local inputs & generated outputs
+inputs/*
+outputs/*
