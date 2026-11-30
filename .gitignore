@@ -15,3 +15,9 @@ token.json
 # Local inputs & generated outputs
 inputs/*
 outputs/*
+
+# Skill runtime artifacts
+outputs/
+raw_ads.jsonl
+cards_*.json
+plan_*.json
