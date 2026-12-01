@@ -153,10 +153,22 @@ def main() -> None:
     parser.add_argument("--relaxed", action="store_true",
                         help="Drop the 'has a fresh ad in 1-7/8-30d' requirement. "
                              "Use only when a mature niche yields too few products.")
+    parser.add_argument("--min-ads", type=int, default=0,
+                        help="Minimum ads ever seen for the product (default 0). "
+                             "Set 5+ on thin niches: a domain with 1 ad running 400 days "
+                             "otherwise outranks a real operator with 40 active ads, because "
+                             "percentile ranking has no notion of scale.")
     args = parser.parse_args()
 
     weights = parse_weights(args.weights)
     products = json.loads(Path(args.inp).read_text(encoding="utf-8"))
+
+    if args.min_ads:
+        before = len(products)
+        products = [p for p in products if int(p.get("ads_total") or 0) >= args.min_ads]
+        if before != len(products):
+            print(f"[info] --min-ads {args.min_ads}: kept {len(products)}/{before} products",
+                  file=__import__("sys").stderr)
 
     def eligible_now(p: dict) -> bool:
         if int(p.get("active_ads") or 0) < args.min_active:

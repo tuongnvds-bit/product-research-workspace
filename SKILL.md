@@ -37,7 +37,8 @@ Trigger thường gặp: "Research sản phẩm: neck massager", "quét Meta Ad 
 ```
 SKILL_DIR = ${HERMES_HOME:-$HOME/.hermes}/skills/research/product-research
 $SKILL_DIR/scripts/google_autocomplete.py   # Phase 1 — quét autocomplete
-$SKILL_DIR/scripts/mal_extract.js           # Phase 3 — JS trích card Meta Ad Library
+$SKILL_DIR/scripts/mal_extract.js           # Phase 3 — JS trích header + card Meta Ad Library
+$SKILL_DIR/scripts/mal_plan.py              # Phase 3 — sinh ma trận query facet + cap 3000 ad
 $SKILL_DIR/scripts/mal_store.py             # Phase 3 — gom ad → sản phẩm, tính bucket
 $SKILL_DIR/scripts/score.py                 # Phase 3 — chấm /100, lọc, xuất CSV
 $SKILL_DIR/scripts/build_sheet.py           # Phase 5 — Google Sheet 4 tab (+CSV fallback)
@@ -178,6 +179,14 @@ python3 "$SKILL_DIR/scripts/score.py" \
 
 Nếu ngách trưởng thành mà ra quá ít sản phẩm (điều kiện 2 loại oan những domain đã chạy 4–5 ad >90 ngày nhưng không ra creative mới), chạy lại với `--relaxed` để bỏ điều kiện 2 — **và ghi rõ trong báo cáo là đã nới điều kiện**.
 
+**Ngách mỏng — luôn thêm `--min-ads 5`.** Điểm /100 dùng percentile nên **không có khái niệm quy mô**: một domain chỉ có 1 ad chạy 400 ngày sẽ vượt mặt operator thật có 40 ad active. Đo thật ở ngách tuning fork: 93 domain nhưng chỉ **13 domain là đối thủ thật** (≥5 ad, ≥1 active); 80 domain còn lại là long-tail 1–4 ad. Chạy:
+
+```bash
+python3 "$SKILL_DIR/scripts/score.py" --in ... --min-ads 5 --min-active 1 --relaxed
+```
+
+Với ngách rất mỏng, **gom theo domain thay vì domain+slug**: cùng một shop tách slug sẽ làm số liệu vụn ra (vemise.com hiện thành 3 nhóm 9/13/17 ad thay vì 39 ad thật).
+
 ## Phase 4 — Kiểm tra chéo Tây Ban Nha (ES)
 
 **Đây KHÔNG phải bước dedupe.** Mục đích là tìm **khoảng trống thị trường**: domain nào đã chạy ở US nhưng **chưa** xuất hiện ở ES → đó là cơ hội triển khai sản phẩm sang ES.
@@ -216,7 +225,7 @@ Kết quả ghi 2 cột:
 
 **Mọi kết quả research đều ghi vào Drive folder `Hermes`:**
 `https://drive.google.com/drive/folders/1bo0pnMXGUB5E5V6mSFjfxvkKoK8KcqhC`
-(folder ID `1bo0pnMXGUB5E5V6mSFjfxvkKoK8KcqhC` — đã hard-code làm default `--drive-folder` trong `build_sheet.py`).
+(folder ID `1bo0pnMXGUB5E5V6mSFjfxvkKoK8KcqhC` — là default của `--drive-folder` trong `build_sheet.py`; đổi bằng biến môi trường `PR_DRIVE_FOLDER` hoặc cờ `--drive-folder`).
 
 ```bash
 # Google Sheets phải chạy bằng interpreter CÓ google-api-python-client.
@@ -251,7 +260,7 @@ Chạy `build_sheet.py` bằng **đúng interpreter có google libs** (interpret
 - **Một call `browser_exec` = một đơn vị việc có thể chết** (mở trang → chờ → trích → ghi đĩa → `print`). Không nhồi 5 keyword vào một call.
 - **Luôn dùng `session="product-research"`** cho mọi call của cùng một phiên research để giữ cookie/trạng thái.
 - **CAPTCHA Google** (`429 sorry/index`): dừng ngay, báo người dùng giải trên cửa sổ trình duyệt, không tự bypass.
-- **Login wall Facebook**: nếu số card/query tụt hoặc có `Log in` chặn kết quả, nhờ người dùng đăng nhập qua `browser_vault` (không bao giờ tự nhập mật khẩu).
+- **Đừng cố đăng nhập Facebook để phá trần card.** Cookie không tồn tại giữa các lần gọi `browser_exec` (set cookie → gọi lại → mất), nên login xong cũng không dùng lại được. Cứ chạy ẩn danh với facet sweep; nếu số card/query tụt bất thường thì đổi facet, không phải đi login. Không bao giờ tự nhập mật khẩu.
 - **Không bịa dữ liệu**: nếu một keyword trả 0 card hợp lệ, ghi 0 và ghi rõ keyword đó; không suy diễn số liệu ad.
 - **Đóng tab** sau mỗi phase xong (`js("window.close()")` hoặc `goto_url("about:blank")`) để giải phóng RAM.
 
